@@ -1,7 +1,5 @@
 [![Discord](https://discordapp.com/api/guilds/866079527256195112/widget.png)](https://discord.gg/E4a6XfRvHe)
 
-# EasyNPC - Home
-
 <img alt="logo" src="images/easynpc/logo-text.png" width="300">
 
 Painlessly mix, merge, and resolve conflicts and compatibility issues for all of your NPC overhauls.
