@@ -29,7 +29,7 @@ Painlessly mix, merge, and resolve conflicts and compatibility issues for all of
 </tr>
 </table>
 
-## Features
+# Features
 
 EasyNPC is a modding and automation tool for NPC appearances in Bethesda games. Its mission is to highlight the choices that truly matter - i.e. how an NPC is going to look - while automating most of the tedious work around conflict resolution and load-time optimization.
 
@@ -43,15 +43,15 @@ With EasyNPC, you can:
 
 For more details about individual features, refer to the [changelog](https://github.com/focustense/easymod/blob/master/Focus.Apps.EasyNpc/CHANGELOG.md) and [open issues](https://github.com/focustense/easymod/issues?q=is%3Aopen+is%3Aissue+label%3Aeasynpc).
 
-## Requirements
+# Requirements
 
 * Windows 10
 * [Mod Organizer 2](https://www.modorganizer.org/) (recommended) or [Vortex Mod Manager](https://www.nexusmods.com/about/vortex/)
 * A supported game, such as Skyrim Special Edition or Skyrim VR.
 
-## Getting Started
+# Getting Started
 
-### Should I use this?
+## Should I use this?
 
 EasyNPC's primary audience is individual players with basic modding experience, as well as some mod-list developers. You should give this a try if **all** of the following apply:
 * You already use or plan to use a large number of overlapping NPC overhauls
@@ -67,7 +67,7 @@ You don't need to be an expert to use EasyNPC. However, people who are just star
 
 If you can confidently answer "yes" to the above questions, then you should have no trouble getting EasyNPC to work for you.
 
-### Installation
+## Installation
 
 1. Download the [latest release](https://github.com/focustense/easymod/releases/latest). Look for the file named like `EasyNPC-x.y.z.7z`.
 2. Extract to the folder of your choice.
@@ -78,7 +78,7 @@ If you can confidently answer "yes" to the above questions, then you should have
    - **Vortex:** Launch EasyNPC using the [Vortex extension](https://www.nexusmods.com/site/mods/265).
 5. Mod Organizer users: add a second executable for the [Post-Build Checker](easynpc-post-build.md), by adding the `-z` [argument](easynpc-arguments.md) to the same command-line arguments used in step 4. Vortex users don't need to do this, the extension automatically registers both buttons.
 
-### First-time use
+## First-time use
 
 1. While not required, it is recommended that you [optimize your load order](easynpc-load-order.md) for EasyNPC **before** launching it the first time. This **does not matter after the first time**, unless you [reset your profile](easynpc-profile-reset.md).
 2. You'll be asked to confirm your settings. Make sure that both the Mod Root Directory and Face Preview (Mugshots) are correct.
@@ -95,7 +95,7 @@ If you can confidently answer "yes" to the above questions, then you should have
 8. Activate the new EasyNPC mod and **deactivate the original NPC visual overhauls.** This step is important and generally not optional. The EasyNPC mod files are BSA-packed, which means that leaving the original mods active can cause conflicts from loose files, even if you've correctly added the EasyNPC mod to the bottom of your load order.
    - It is recommended to do this in a new profile in your mod manager, so that you can easily switch back if you decide to change your settings and build a new mod.
 
-### Post-build checker
+## Post-build checker
 
 Some people end up with [conflicts at the end of the process](easynpc-conflicts.md), leading to the typical in-game issues such as blackface, bald heads with vanilla appearance, etc. Most of the time, this is simply a failure to follow step 8 above, although there may be cases where it is not possible to disable all of the conflicting mods. If this is happening to you - or if you just want to check to make sure everything's OK before you launch the game - then you can run EasyNPC in **post-build** mode.
 
@@ -105,7 +105,7 @@ Some people end up with [conflicts at the end of the process](easynpc-conflicts.
 
 Post-build mode will identify any problems with your EasyNPC mod setup, including conflicts. After following step 8 above (**not** before!) and switching to your "final" mod manager profile, run the second executable you set up in the [Installation](#installation) section, with the `-z` option. (Vortex users, simply click the "EasyNPC Post-Build" button next to the regular EasyNPC launcher.)
 
-## Community & Support
+# Community & Support
 
 Questions? Problems? Please have a look at the following options.
 
