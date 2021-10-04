@@ -39,7 +39,7 @@ With EasyNPC, you can:
 * Choose any NPC option from any installed replacer, regardless of priority or load order
 * Automatically patch visual replacers to work with foundational mods such as the Unofficial Patch or AI Overhaul
 * Merge all of the above into a single standalone mod, packed as BSAs for optimal load times
-* Avoid crashes and [blackface](blackface.md) bugs.
+* Avoid crashes and [blackface](npc-bugs#blackface) bugs.
 
 For more details about individual features, refer to the [changelog](https://github.com/focustense/easymod/blob/master/Focus.Apps.EasyNpc/CHANGELOG.md) and [open issues](https://github.com/focustense/easymod/issues?q=is%3Aopen+is%3Aissue+label%3Aeasynpc).
 
