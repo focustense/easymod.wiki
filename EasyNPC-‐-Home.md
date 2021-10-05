@@ -97,7 +97,7 @@ If you can confidently answer "yes" to the above questions, then you should have
 
 ## Post-build checker
 
-Some people end up with [conflicts at the end of the process](easynpc-conflicts.md), leading to the typical in-game issues such as blackface, bald heads with vanilla appearance, etc. Most of the time, this is simply a failure to follow step 8 above, although there may be cases where it is not possible to disable all of the conflicting mods. If this is happening to you - or if you just want to check to make sure everything's OK before you launch the game - then you can run EasyNPC in **post-build** mode.
+Some people end up with [conflicts at the end of the process](easynpc-‐-post‐build-checker#facegen-conflicts), leading to the typical in-game issues such as blackface, bald heads with vanilla appearance, etc. Most of the time, this is simply a failure to follow step 8 above, although there may be cases where it is not possible to disable all of the conflicting mods. If this is happening to you - or if you just want to check to make sure everything's OK before you launch the game - then you can run EasyNPC in **post-build** mode.
 
 <a href="images/easynpc/screenshots/post-build.png">
   <img src="images/easynpc/screenshots/post-build.png" width="300">
