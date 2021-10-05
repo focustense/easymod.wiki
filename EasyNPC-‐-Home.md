@@ -76,7 +76,7 @@ If you can confidently answer "yes" to the above questions, then you should have
 4. Register Easy NPC with your mod manager, ensuring that you use the correct [command-line arguments](easynpc-‐-command‐line-arguments):
    - **Mod Organizer:** Add Easy NPC [as an executable](https://github.com/ModOrganizer2/modorganizer/wiki/Executables-window).
    - **Vortex:** Launch EasyNPC using the [Vortex extension](https://www.nexusmods.com/site/mods/265).
-5. Mod Organizer users: add a second executable for the [Post-Build Checker](easynpc--‐post-build-checker), by adding the `-z` [argument](easynpc-‐-command‐line-arguments) to the same command-line arguments used in step 4. Vortex users don't need to do this, the extension automatically registers both buttons.
+5. Mod Organizer users: add a second executable for the [Post-Build Checker](easynpc-‐-post‐build-checker), by adding the `-z` [argument](easynpc-‐-command‐line-arguments) to the same command-line arguments used in step 4. Vortex users don't need to do this, the extension automatically registers both buttons.
 
 ## First-time use
 
@@ -103,7 +103,7 @@ Some people end up with [conflicts at the end of the process](easynpc-conflicts.
   <img src="images/easynpc/screenshots/post-build.png" width="300">
 </a>
 
-[Post-build mode](easynpc--‐post-build-checker) will identify any problems with your EasyNPC mod setup, including conflicts. After following step 8 above (**not** before!) and switching to your "final" mod manager profile, run the second executable you set up in the [Installation](#installation) section, with the `-z` option. (Vortex users, simply click the "EasyNPC Post-Build" button next to the regular EasyNPC launcher.)
+[Post-build mode](easynpc-‐-post‐build-checker) will identify any problems with your EasyNPC mod setup, including conflicts. After following step 8 above (**not** before!) and switching to your "final" mod manager profile, run the second executable you set up in the [Installation](#installation) section, with the `-z` option. (Vortex users, simply click the "EasyNPC Post-Build" button next to the regular EasyNPC launcher.)
 
 # Community & Support
 
