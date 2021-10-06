@@ -12,7 +12,7 @@ Use the grid to choose an NPC to customize.
 
 Aside from clicking on rows to select an NPC, you can also:
 
-* Type some text into any of the text boxes in the header, to quickly filter the list. Filters are cumulative, i.e. typing "sky" under _Base Plugin_ and "her" under _Editor ID_ will show only NPCs with a Base Plugin containing "sky" **and** an Editor ID containing "her".
+* Type some text into any of the text boxes underneath the column headers in order to quickly filter the list. Filters are cumulative, i.e. typing "sky" under _Base Plugin_ and "her" under _Editor ID_ will show only NPCs with a Base Plugin containing "sky" **and** an Editor ID containing "her".
 * Click on any of the column headers (outside the search box) to sort by that column. Default sorting is by load order and form ID.
 
 <table><tr><td>
@@ -80,8 +80,8 @@ The plugin list shows some helpful indicator icons next to each plugin, which pr
 
 * ![Default Plugin Icon](images/easynpc/default-plugin-icon.png) **Default Plugin:** This plugin is chosen as the default. See [Default Plugin](#default-plugin) for a detailed explanation of what this means and when you should (or shouldn't) change the default.
 * ![Face Plugin Icon](images/easynpc/face-plugin-icon.png) **Face Plugin:** Visual appearance is based on this option. See [Face Plugin](#face-plugin) for more information.
-* ![Face Overrides Icon](images/easynpc/face-overrides-icon.png) **Face Overrides:** This plugin makes _some_ changes to the NPC's face, although those changes might be trivial, e.g. tweaking a single slider. This comparison is based on the _base record_, which means the icon may show up even if e.g. the record is based on another mod, such as the Unofficial Patch, and the Unofficial Patch made the same change. Put differently, the icon does not imply that the plugin provides a "unique" appearance for this NPC, only a "non-vanilla" appearance.
-* ![FaceGen Required Icon](images/easynpc/facegen-required-icon.png) **Facegen Required:** Means that the record uses different Head Parts from the vanilla record and therefore requires a facegen file in order to work correctly, otherwise [blackface](npc-bugs#blackface) or other glitches will result. This icon does **not** mean that there is some _problem_ with the mod or plugin, and you should normally assume that the mod author did his due diligence and provided facegens where necessary. If the mod is actually missing the required facegen, you'll be notified on the [Build page](easynpc-‐-build#conflicts).
+* ![Face Overrides Icon](images/easynpc/face-overrides-icon.png) **Face Overrides:** This plugin makes _some_ changes to the NPC's face, although those changes might be trivial, e.g. tweaking a single slider. This comparison is based on the _base record_, which means the icon may show up even if the face edits were simply copied from one of the plugin's other masters, such as the Unofficial Patch. Put another way, the icon does not imply that the plugin provides a "unique" appearance for this NPC, only a "non-vanilla" appearance.
+* ![FaceGen Required Icon](images/easynpc/facegen-required-icon.png) **Facegen Required:** Means that the record uses different Head Parts from the vanilla record and therefore requires a facegen file in order to work correctly, otherwise [blackface](npc-bugs#blackface) or other glitches will result. This icon does **not** mean that there is some _problem_ with the mod or plugin, and you should normally assume that the mod author did his due diligence and provided facegens where necessary. If the mod is actually missing the required facegen, you'll be notified on the [Build page](easynpc-‐-build#conflicts) before you build.
 * ![Wig Icon](images/easynpc/wig-icon.png) **Wig:** NPC's "hair" is based on a wig provided in a Worn Armor. This used to be a greater concern in pre-0.9 versions, but can generally be ignored today. Wigs can occasionally lead to conflicts with dynamic body replacers, but these conflicts are rare and not a reason to avoid the plugin.
 
 Clicking on a plugin once will display the actions available for that plugin, as well as highlighting the corresponding mugshot, if available.
@@ -99,9 +99,9 @@ For more experienced modders, a better way to understand "default plugin" might 
 
 ## Face Plugin
 
-The term "face plugin" has some legacy baggage and is better to think of as the "appearance plugin" or "visual plugin". **All** of the NPC's visual characteristics _[except default outfits](https://github.com/focustense/easymod/issues/8)_ (including body type, skin tone, height, weight, etc.) will be taken from this plugin.
+The term "face plugin" has some legacy baggage and is better to think of as the "appearance plugin" or "visual plugin". **All** of the NPC's visual characteristics (including body type, skin tone, height, weight, etc.) _[except default outfits](https://github.com/focustense/easymod/issues/8)_ for the selected NPC will be taken from this plugin.
 
-The selected face plugin is equivalent to the selected mugshot.
+Most of the time, the selected face plugin is equivalent to the selected mugshot, and EasyNPC keeps them in sync.
 
 Face plugins are _merged_ into EasyNPC's output. Unlike the [default plugin](#default-plugin), selecting a plugin to be the Face Plugin does _not_ create a master dependency on that plugin. EasyNPC handles all of the patching to make sure that the visual attributes from the face plugin are combined with the behavior attributes from the default plugin, and ensures that all required facegen files and secondary resources (textures, morphs, etc.) are also included in the merge.
 
