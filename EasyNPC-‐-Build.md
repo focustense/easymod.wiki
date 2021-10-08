@@ -45,7 +45,8 @@ Summarizes issues that you might need to fix before you build, or in some cases 
 
 * **Critical issues:** If this number is not zero, then you'll be unable to start the build. Check both the [Alert Details](#alert-details) and [Output Settings](#output-settings) for errors.
 * **NPC conflicts:** Indicates how many NPCs have a conflict between their record and facegen data, and will therefore be [bugged in the game](npc-bugs). Refer to the [Alert Details](#alert-details) to see which ones. While EasyNPC won't prevent you from starting a build in this state, it means that you will have to patch them manually at the end of the process. Please don't file bugs about NPCs that EasyNPC warned you about!
-* **Missing assets:** If some plugins are trying to reference asset files that are missing from the current mod list/load order, they'll be shown here, with details in the [Resources](#resources) section. Missing assets may be benign, but can also cause a variety of [bugs](npc-bugs) from crashes to [purpleface](npc-bugs#purpleface) to [clearface](npc-bugs#clearface). If there are no missing assets, this will say `All assets found` instead.
+* **Missing assets:** If some plugins are trying to reference asset files that are missing from the current mod list/load order, they'll be shown here, with details in the [Resources](#resources) section. If there are no missing assets, this will say `All assets found` instead.
+    * Texture paths referenced by NIFs (including facegens) are currently not included in this check. This is [planned for a future release](https://github.com/focustense/easymod/issues/129).
 * **Other issues:** These are low-priority issues that indicate "something unexpected", but likely not leading to actual bugs or crashes. It's still a good idea to take a look at the [Alert Details](#alert-details), but if you're in a hurry or don't understand all of them, they're generally safe to ignore.
 * **Suppressed warnings:** The number of warnings you've explicitly chosen to [permanently ignore](easynpc-‐-settings#ignore-warnings).
 
@@ -57,3 +58,52 @@ Information/settings related to the final output of the build.
 * **Output already exists:** If you see this error, it means that there is already a mod with the name you're trying to give. Go to the [Output Settings](#output-settings) and choose a different name. If everything is OK here, this message will say `Output directory is empty` instead.
 * **Asset size:** Total size of all assets detected by EasyNPC. This may differ slightly from the final size of the mod, but should be accurate to within a few percent.
 * **Compressed size:** This is an **ESTIMATE** of what the final size will be after all assets have been packed into archives (BSA). The estimate is based on how well different asset types _usually_ compress - the true final size cannot be known until they are actually compressed. If you disable BSA packing, then this doesn't apply.
+
+# NPC Details
+
+Displays details about all of the NPCs currently loaded.
+
+> ![NPC Details](images/easynpc/screenshots/build-npc-details.png)
+
+At the top of this section is tabs that can be used to filter which [category of NPCs](#npcs-summary) will be displayed. By default, all NPCs are shown, with row highlighting to indicate which category applies. Row highlighting is turned off in the filtered views.
+
+Modded NPCs will indicate which [Default Plugin](#easynpc-‐-profile#default-plugin) and [Face Plugin](#easynpc-‐-profile#face-plugin) they are configured with, but can't be directly changed from here. To change the settings for an NPC, double-click on that row to be taken to the Profile page for that NPC.
+
+Note that only _Modded_ and _Ignored_ NPCs support double-clicking. Vanilla NPCs are excluded from the profile because there are no modding options, and unmoddable NPCs aren't supported at all.
+
+# Master Details
+
+Shows which plugins will be master dependencies of the EasyNPC generated plugin once the build is completed.
+
+> ![Master Details](images/easynpc/screenshots/build-master-details.png)
+
+If there are any masters that EasyNPC doesn't think should be here, they'll be labeled as "suspicious" and the rows highlighted red. **The "suspicious" flag is based on the inferred category.** Mods with a category of either _NPC Overhaul_ or _Patch for NPC Overhaul_ are considered suspicious.
+
+The categories shown here are not related to Nexus mod categories. They are categories inferred by EasyNPC and there is currently a very limited set of them:
+- **Base Game** is vanilla and DLC (Skyrim.esm, Update.esm, Dawnguard.esm, etc.)
+- **NPC Overhaul** is a mod whose primary purpose _seems_ to be to change the visual appearance of NPCs.
+- **Patch for NPC Overhaul** is a mod that looks like a compatibility patch between an NPC Overhaul (see above) and any other mod.
+- **Uncategorized** is any plugin not in the above categories.
+
+To see which NPCs are responsible for a master dependency, double-click on that row and you'll be taken to the Profile page, set to use that plugin as a [Default Plugin filter](easynpc-‐-profile#filters). **If the list of NPCs is empty**, keep in mind that master dependencies can be indirect - e.g. a dependency on an NPC Overhaul might be because an NPC is using the _patch_ for that overhaul as a Default Plugin. For this reason, as the in-app help text says, it is best to work from the bottom row upward if you are trying to eliminate masters.
+
+<table><tr><td>
+  <p><b>Note on accuracy:</b> Mods don't include accurate machine-readable information that says "I am an NPC overhaul" or "I am a patch". EasyNPC makes a lot of educated guesses in order to infer the categories being shown, and because they are guesses, the results may be factually wrong, or at least inconsistent with your own analysis.</p>
+  <p><em>Don't</em> take EasyNPC's word as final - it is OK to proceed with the build if it flags a plugin as suspicious, but you know it's there on purpose. On the other hand, <b>DO</b> work to eliminate masters that you can confirm are actually NPC replacers, if possible, because if left as-is, then you won't be able to deactivate those mods afterward, and you'll have to resolve <a href="npc-bugs#blackface">conflicts</a> either manually or via the <a href="easynpc-‐-post‐build-checker">post-build checker</a>.</p>
+</td></tr></table>
+
+# Resources
+
+Lists any resources (AKA "assets", or just "files") being referenced by your chosen NPC mods that EasyNPC can't find.
+
+![Missing Assets](images/easynpc/screenshots/build-missing-resources.png)
+
+It's rare to see anything here, because it's rare for mod authors to forget to include required assets in their mod. However, there are some situations where this might come up in practice:
+- You're trying to use an AIO Replacer like _Bijin All-in-One_, and don't have the original mods installed or enabled. In most such cases, the descriptions for these mods will clearly indicate that they are not standalone and require the individual mods to work.
+- You've hidden or deleted some files from the source mods.
+- EasyNPC was started without a required deployment (Vortex-specific).
+- Or, if this is from a brand-new mod just released in the last few days, it may actually be a problem with the mod.
+
+On severity: Missing assets may occasionally be benign, but can also cause a variety of [bugs](npc-bugs) from crashes to [purpleface](npc-bugs#purpleface) to [clearface](npc-bugs#clearface). In general, these should be treated as potentially serious and not ignored.
+
+Click on a resource row to see which NPCs are requiring this file. Double-click on one of these NPC detail rows to jump to that NPC in the Profile view, where you can switch the face to a different mod/plugin.
