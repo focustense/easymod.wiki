@@ -32,7 +32,7 @@ By default, this points to a "Mugshots" folder inside the EasyNPC app directory,
 
 Normally, EasyNPC expects the mugshot pack to have the same name as an installed mod, which is how it matches the two together. This name can either be the "installed name", i.e. the name of the mod directory on your local disk, or it can be the "official name", i.e. the name provided by the author. However, there are a few caveats regarding the official name:
 - Mod authors sometimes change the name of a mod. This can cause mugshots which used to work to mysteriously break when you update or reinstall the mod.
-- In Mod Organizer 2, the mod metadata is actually stored with the mod _download_. If you delete your downloads, i.e. in order to free up disk space, or if you downloaded mods manually or with an external tool like Wabbajack, then you may be missing some or all of this metadata, and EasyNPC will not be able to match against the official name, only the installed name.
+- In Mod Organizer 2, the mod metadata is stored with the mod _download_. If you delete your downloads, i.e. in order to free up disk space, or if you downloaded mods manually or with an external tool like Wabbajack, then you may be missing some or all of this metadata, and EasyNPC will not be able to match against the official name, only the installed name.
 
 No matter what the reason is for a failed match, you can always solve it by adding a synonym:
 
@@ -45,7 +45,7 @@ The changes take effect automatically - you don't need to restart or save anythi
 <table><tr><td>
 <p>❗ Synonyms are <em>from mod to mugshots</em>, not the other way around. You can't use this system to combine multiple mugshot packs to use with a single "All-in-One" replacer such as Bijin AIO, and there are no plans to implement such a feature. AIO replacers are not recommended for use with EasyNPC, and if you were previously using one in order to save load order slots, you should disable it and restore the original mods. Since EasyNPC is going to merge everything into a single plugin anyway, there is no reason to use such replacers.</p>
 
-<p>You <strong>can</strong>, however, use this feature to match a single large mugshot pack with multiple smaller mods. An example of this would be using the Pride of Skyrim mugshots with the older PA mods before they got merged into Pride of Skyrim. Essentially, if the same name appears multiple times under `Use previews`, then that is OK, but if the same name appears multiple times under `Mod Name`, then that is wrong and not going to work.</p>
+<p>You <strong>can</strong>, however, use this feature to match a single large mugshot pack with multiple smaller mods. An example of this would be using the Pride of Skyrim mugshots with the older PA mods before they got merged into Pride of Skyrim. Essentially, if the same name appears multiple times under <code>Use previews</code>, then that is OK, but if the same name appears multiple times under <code>Mod Name</code>, then that is wrong and not going to work.</p>
 </td></tr></table>
 
 # Build Settings
@@ -63,7 +63,7 @@ To ignore a build warning (alert) for a specific plugin:
 3. Click twice on the cell under `Warnings to Ignore`, and then tick the warnings you no longer want to see.
 
 <table><tr><td>
-💡 <strong>TIP:</strong> If you aren't sure which warnings you need to ignore, click on the <blockquote>?</blockquote> button on the right side of the alert. The "Type ID" shown at the top will have the same name as one of the drop-down items.
+💡 <strong>TIP:</strong> If you aren't sure which warnings you need to ignore, click on the <code>?</code> button on the right side of the alert. The "Type ID" shown at the top will have the same name as one of the drop-down items.
 </table></tr></td>
 
 You can un-ignore a warning at any time by clicking the ![Delete](images/easynpc/delete-icon.png) icon next to it.
