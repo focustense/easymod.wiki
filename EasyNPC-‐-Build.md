@@ -82,10 +82,10 @@ If there are any masters that EasyNPC doesn't think should be here, they'll be l
 The categories shown here are not related to Nexus mod categories. They are categories inferred by EasyNPC and there is currently a very limited set of them:
 - **Base Game** is vanilla and DLC (Skyrim.esm, Update.esm, Dawnguard.esm, etc.)
 - **NPC Overhaul** is a mod whose primary purpose _seems_ to be to change the visual appearance of NPCs.
-- **Patch for NPC Overhaul** is a mod that looks like a compatibility patch between an NPC Overhaul (see above) and any other mod.
+- **Patch for NPC Overhaul** is a mod that looks like a compatibility patch between an NPC Overhaul (see above) and another mod. Specifically, it uses the same face as an identified Overhaul and references that overhaul as a master.
 - **Uncategorized** is any plugin not in the above categories.
 
-To see which NPCs are responsible for a master dependency, double-click on that row and you'll be taken to the Profile page, set to use that plugin as a [Default Plugin filter](easynpc-‐-profile#filters). **If the list of NPCs is empty**, keep in mind that master dependencies can be indirect - e.g. a dependency on an NPC Overhaul might be because an NPC is using the _patch_ for that overhaul as a Default Plugin. For this reason, as the in-app help text says, it is best to work from the bottom row upward if you are trying to eliminate masters.
+To see which NPCs are responsible for a master dependency, double-click on that row and you'll be taken to the Profile page, set to use that plugin as a [Default Plugin filter](easynpc-‐-profile#filters). **If the list of NPCs is empty**, keep in mind that master dependencies can be indirect - e.g. a dependency on an NPC Overhaul might be showing because some NPC is set to use the _patch_ for that overhaul as a Default Plugin. For this reason, as the in-app help text says, it is best to work from the bottom row upward if you are trying to eliminate masters.
 
 <table><tr><td>
   <p><b>Note on accuracy:</b> Mods don't include accurate machine-readable information that says "I am an NPC overhaul" or "I am a patch". EasyNPC makes a lot of educated guesses in order to infer the categories being shown, and because they are guesses, the results may be factually wrong, or at least inconsistent with your own analysis.</p>
@@ -96,7 +96,7 @@ To see which NPCs are responsible for a master dependency, double-click on that 
 
 Lists any resources (AKA "assets", or just "files") being referenced by your chosen NPC mods that EasyNPC can't find.
 
-![Missing Assets](images/easynpc/screenshots/build-missing-resources.png)
+> ![Missing Assets](images/easynpc/screenshots/build-missing-resources.png)
 
 It's rare to see anything here, because it's rare for mod authors to forget to include required assets in their mod. However, there are some situations where this might come up in practice:
 - You're trying to use an AIO Replacer like _Bijin All-in-One_, and don't have the original mods installed or enabled. In most such cases, the descriptions for these mods will clearly indicate that they are not standalone and require the individual mods to work.
@@ -112,7 +112,7 @@ Click on a resource row to see which NPCs are requiring this file. Double-click 
 
 Displays important notifications about your pending build.
 
-![Alerts](images/easynpc/screenshots/build-alert-details.png)
+> ![Alerts](images/easynpc/screenshots/build-alert-details.png)
 
 ## Alert Severity
 
@@ -145,10 +145,10 @@ If you're finding a certain warning to be spammy or not useful, you can permanen
 
 Allows you to further configure how EasyNPC will generate its mod.
 
-![Output Settings](images/easynpc/screenshots/build-output-settings.png)
+> ![Output Settings](images/easynpc/screenshots/build-output-settings.png)
 
 The settings currently available are:
 
 * **Mod Name:** The _name_ (not including path) of the mod to build. Mods are always created in your configured mod directory, alongside all of your other mods. This name must be unique - if a previous build was attempted with the same name, and you quit the app mid-build or something crashed, then you'll need to delete it before you can reuse the old name.
-* **Pack files into archives:** Disable this if you don't want BSAs, only loose files. This might make the build faster by eliminating a step, at the expense of using up to 10x more disk space and causing the game to start more slowly. If you're doing this to avoid conflicts with other mods, note that you can normally use the [Post-Build Checker](easynpc-‐-post-build-checker) to extract the _specific_ files you need instead of making everything loose. This option is for power users only (e.g. Wabbajack authors) and most people should leave it enabled.
+* **Pack files into archives:** Disable this if you don't want BSAs, only loose files. This might make the build faster by eliminating a step, at the expense of using up to 10x more disk space and causing the game to start more slowly. If you're doing this to avoid conflicts with other mods, note that you can normally use the [Post-Build Checker](easynpc-‐-post‐build-checker) to extract the _specific_ files you need instead of making everything loose. This option is for power users only (e.g. Wabbajack authors) and most people should leave it enabled.
 * **Attempt conversion of wigs to head parts:** Also known as "dewiggification", will attempt to convert the Worn Armor-based wigs in mods such as High Poly NPC Overhaul back to regular hair, which can help eliminate "bald bugs" and various conflicts with body replacers/distributors. This often won't work, but there is usually no harm in leaving it enabled anyway. The one time you may want to disable it is if you are using "hair physics" mods for NPCs (it will not affect hair physics for your player character), as the physics behavior may be lost on conversion.
