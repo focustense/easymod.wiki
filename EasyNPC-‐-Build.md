@@ -107,3 +107,48 @@ It's rare to see anything here, because it's rare for mod authors to forget to i
 On severity: Missing assets may occasionally be benign, but can also cause a variety of [bugs](npc-bugs) from crashes to [purpleface](npc-bugs#purpleface) to [clearface](npc-bugs#clearface). In general, these should be treated as potentially serious and not ignored.
 
 Click on a resource row to see which NPCs are requiring this file. Double-click on one of these NPC detail rows to jump to that NPC in the Profile view, where you can switch the face to a different mod/plugin.
+
+# Alert Details
+
+Displays important notifications about your pending build.
+
+![Alerts](images/easynpc/screenshots/build-alert-details.png)
+
+## Alert Severity
+
+Alerts are classified and sorted by their severity:
+- ![Error Icon](images/easynpc/error-icon.png) **High (Error):** This either makes it impossible to build (e.g. invalid mod directory) or makes the build too risky for EasyNPC to attempt (e.g. corrupted BSA).
+- ![Warning Icon](images/easynpc/warning-icon.png) **Medium (Warning):** You can ignore this if you want, but it will probably lead to [bugs in game](npc-bugs) if not corrected.
+- ![Info Icon](images/easynpc/info-icon.png) **Medium (Hint):** Not likely to cause any actual problems, but something you might not expect, like NPCs pointing to a fallback plugin because you disabled the plugin you originally chose. 
+
+## Alert Types
+
+For any alert, you can always click on the `?` button on the right side of the alert to get help text within the app, including suggestions to resolve or work around the problem. The following documentation is supplementary and not guaranteed to always be up to date.
+
+* `ModDirectoryNotFound` - you didn't specify a [Mod Directory](easynpc-‐-settings#mod-directory) in your app settings, or the directory specified is invalid (doesn't exist). This makes it impossible for EasyNPC to find any of the assets required for merge, and EasyNPC therefore won't allow the build to start.
+* `BadArchive` - some NPCs are referencing a face plugin whose archives (BSAs) can't be read, either due to file corruption or because you have them opened in another app. Considered a severe error because although the build may technically succeed, it will almost always be broken when used in the game, and probably cause crashes.
+* `MissingFaceGen` - there is no FaceGen file for the face option (plugin) you've chosen, and EasyNPC has detected that this is required because the plugin changes the effective head parts. [Blackface](npc-bugs#blackface) is usually the _best_ possible outcome here, and if unlucky it may crash your game.
+* `MultipleArchiveSources` - simply tells you that there is more than one copy of an archive (BSA) in your active mods. EasyNPC should prioritize the same one that the game would normally prioritize - however, having multiple copies typically means that you've got multiple versions of the same mod installed _and active_ at the same time, which is usually not intentional. This may also be the result of a "BSA replacer", although these are uncommon.
+* `MultipleFaceGen` - there is more than one facegen for the same NPC in the same mod. This can be a result of having multiple versions of a mod installed, which is usually unintended, or it can be the result of having both archive and loose-file versions, which is usually the intended result of a mod hotfix released by the author. You can usually assume that the highest-priority version, which EasyNPC will use, is compatible - but it's a good idea to make sure you understand _why_ there are multiple versions.
+* `MasterPluginRemoved` - an NPC is no longer available because the NPC's base plugin (e.g. 3DNPC) is no longer active in your load order. This just means EasyNPC won't produce any output for this actor, and isn't sure if the removal was intentional or accidental. If it was intentional, you can stop seeing these errors with an [autosave trim](easynpc-‐-maintenance#autosave).
+* `SelectedPluginRemoved` - one of the plugins previously referenced by this NPC - either the [Default Plugin](#easynpc-‐-profile#default-plugin) or [Face Plugin](#easynpc-‐-profile#face-plugin) - is no longer active in your load order. When this happens, EasyNPC does a "soft reset" on the NPC, meaning that _for the duration of this session only_, it will use whichever plugin it would normally have picked if you'd started a brand new profile from scratch. However, this is temporary, and the old (removed) plugin is still being referenced in your profile. To stop seeing this error, select a new plugin explicitly. If the plugin you want is _already_ selected, you can select a different one first and then reselect your preferred plugin, and this will remove the "missing" flag.
+* `FaceGenOverride` - emitted once each for every [FaceGen Override](easynpc-‐-profile#facegen-override) in your profile. This warning is somewhat spammy, but it is telling you that EasyNPC doesn't know how to check for consistency, and **you** need to make sure that the Face Plugin for this NPC is compatible with the FaceGen Override in terms of head parts. A future version will include explicit compatibility checks and eliminate this warning entirely.
+* `WigNotMatched` - if you've enabled wig conversion in the [output settings](#output-settings), then this message indicates that the NPC's wig isn't available to be converted, and that they will continue to have a wig in the final mod. This rarely has any visible effect in the game, although if you are using EasyNPC to clear the way for other tools/mods/patchers that make use of the Worn Armor system, then this might be relevant to you.
+
+💡 **TIP:** If any alert references a specific NPC, you can double-click on it to jump to that NPC on the [Profile](easynpc-‐-profile) page.
+
+## Suppressing Warnings
+
+If you're finding a certain warning to be spammy or not useful, you can permanently ignore it in the [app settings](easynpc-‐-settings#ignore-warnings). However, note that only plugin-specific warnings can be ignored, i.e. you can't ignore severe errors like a missing mod directory.
+
+# Output Settings
+
+Allows you to further configure how EasyNPC will generate its mod.
+
+![Output Settings](images/easynpc/screenshots/build-output-settings.png)
+
+The settings currently available are:
+
+* **Mod Name:** The _name_ (not including path) of the mod to build. Mods are always created in your configured mod directory, alongside all of your other mods. This name must be unique - if a previous build was attempted with the same name, and you quit the app mid-build or something crashed, then you'll need to delete it before you can reuse the old name.
+* **Pack files into archives:** Disable this if you don't want BSAs, only loose files. This might make the build faster by eliminating a step, at the expense of using up to 10x more disk space and causing the game to start more slowly. If you're doing this to avoid conflicts with other mods, note that you can normally use the [Post-Build Checker](easynpc-‐-post-build-checker) to extract the _specific_ files you need instead of making everything loose. This option is for power users only (e.g. Wabbajack authors) and most people should leave it enabled.
+* **Attempt conversion of wigs to head parts:** Also known as "dewiggification", will attempt to convert the Worn Armor-based wigs in mods such as High Poly NPC Overhaul back to regular hair, which can help eliminate "bald bugs" and various conflicts with body replacers/distributors. This often won't work, but there is usually no harm in leaving it enabled anyway. The one time you may want to disable it is if you are using "hair physics" mods for NPCs (it will not affect hair physics for your player character), as the physics behavior may be lost on conversion.
