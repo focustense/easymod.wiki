@@ -1,5 +1,13 @@
-Welcome to the EasyMod wiki!
+Welcome to the EasyMod Wiki! You probably came here looking for...
 
-Documentation can currently be found in the respective project. See the top-level [README](https://github.com/focustense/easymod/blob/master/README.md) for links to individual project docs.
+# Apps
 
-The wiki will be an area for pages that are related to the project, but don't belong with the technical documentation.
+<table border="0">
+  <tr>
+    <td width="400px" align="center">
+      <a href="easynpc-‐-Home">
+        <img alt="EasyNPC" src="images/easynpc/logo-text.png">
+      </a>
+    </td>
+  </tr>
+</table>
