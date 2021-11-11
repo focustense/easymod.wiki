@@ -2,6 +2,7 @@ Use this page to find out if mugshots have been created for a particular NPC ove
 
 | Mod | Mugshot Pack |
 | - | - |
+| [A Rose in the Snow - Reborn] | [Community 2]
 | [Anna NPCs Visual Overhaul - Ella's Version] | [Community 1]
 | [Arissa Re-Imagined] | [Re-Imagined Series]
 | [Auri Re-Imagined] | [Re-Imagined Series]
@@ -28,9 +29,15 @@ Use this page to find out if mugshots have been created for a particular NPC ove
 | [Elegant Elven Followers] | [Small Mods]
 | [Followers Hirelings and Housecarls] | [Community 1]
 | [Fresh Faces] | [Small Mods]
+| [GLAM Astrid and Gabriella] | [Community 2]
+| [GLAM Constance] | [Community 2]
+| [GLAM Elenwen] | [Community 2]
 | [GLAM Haelga] | [Community 1]
 | [GLAM Karliah] | [Community 1]
+| [GLAM Rayya] | [Community 2]
+| [GLAM Senna] | [Community 2]
 | [GLAM Svana] | [Community 1]
+| [GLAM Talsgar] | [Community 2]
 | [Gman749's Ladies of Dawnguard] | [Community 2]
 | [Gman479's Ladies of Riften] | [Community 2]
 | [Gman479's Ladies of Solitude and Dragon Bridge] | [Community 2]
@@ -52,6 +59,7 @@ Use this page to find out if mugshots have been created for a particular NPC ove
 | [LamaKreis's Maidens of Skyrim - Karliah] | [Community 1]
 | [LamaKreis's Maidens of Skyrim - Lydia] | [Community 1]
 | [LamaKreis's Women of Skyrim - Whiterun] | [Community 2]
+| [LM's Serana/Valerica] | [Community 2]
 | [Lucien Re-Imagined] | [Re-Imagined Series]
 | [Lucien Replacer - Ella's Version] | [Community 1]
 | [Male NPC Overhaul] | [Community 1]
@@ -114,6 +122,7 @@ Use this page to find out if mugshots have been created for a particular NPC ove
 | [Whiterun Hold Refine] | [Community 1]
 | [WICO - Windsong Immersive Character Overhaul] | [WICO]
 
+[A Rose in the Snow - Reborn]: https://www.nexusmods.com/skyrimspecialedition/mods/57661
 [Anna NPCs Visual Overhaul - Ella's Version]: https://www.nexusmods.com/skyrimspecialedition/mods/32583
 [Arissa Re-Imagined]: https://www.nexusmods.com/skyrimspecialedition/mods/42405
 [Auri Re-Imagined]: https://www.nexusmods.com/skyrimspecialedition/mods/37996
@@ -143,9 +152,15 @@ Use this page to find out if mugshots have been created for a particular NPC ove
 [Elegant Elven Followers]: https://www.nexusmods.com/skyrimspecialedition/mods/48281
 [Followers Hirelings and Housecarls]: https://www.nexusmods.com/skyrimspecialedition/mods/19200
 [Fresh Faces]: https://www.nexusmods.com/skyrimspecialedition/mods/13789
+[GLAM Astrid and Gabriella]: https://www.nexusmods.com/skyrimspecialedition/mods/53714
+[GLAM Constance]: https://www.nexusmods.com/skyrimspecialedition/mods/51770
+[GLAM Elenwen]: https://www.nexusmods.com/skyrimspecialedition/mods/57426
 [GLAM Haelga]: https://www.nexusmods.com/skyrimspecialedition/mods/45980
 [GLAM Karliah]: https://www.nexusmods.com/skyrimspecialedition/mods/42917
+[GLAM Rayya]: https://www.nexusmods.com/skyrimspecialedition/mods/44771
+[GLAM Senna]: https://www.nexusmods.com/skyrimspecialedition/mods/56926
 [GLAM Svana]: https://www.nexusmods.com/skyrimspecialedition/mods/48022
+[GLAM Talsgar]: https://www.nexusmods.com/skyrimspecialedition/mods/49376
 [Gman749's Ladies of Dawnguard]: https://www.nexusmods.com/skyrimspecialedition/mods/28859
 [Gman479's Ladies of Riften]: https://www.nexusmods.com/skyrimspecialedition/mods/28775
 [Gman479's Ladies of Solitude and Dragon Bridge]: https://www.nexusmods.com/skyrimspecialedition/mods/23343
@@ -169,6 +184,7 @@ Use this page to find out if mugshots have been created for a particular NPC ove
 [LamaKreis's Maidens of Skyrim - Karliah]: https://www.nexusmods.com/skyrimspecialedition/mods/50750
 [LamaKreis's Maidens of Skyrim - Lydia]: https://www.nexusmods.com/skyrimspecialedition/mods/44158
 [LamaKreis's Women of Skyrim - Whiterun]: https://www.nexusmods.com/skyrimspecialedition/mods/48278
+[LM's Serana/Valerica]: https://www.afkmods.com/index.php?/files/file/2300-lms-seranavalerica-high-poly-head-overhaul/
 [Lucien Re-Imagined]: https://www.nexusmods.com/skyrimspecialedition/mods/33607
 [Lucien Replacer - Ella's Version]: https://www.nexusmods.com/skyrimspecialedition/mods/34827
 [Male NPC Overhaul]: https://www.nexusmods.com/skyrimspecialedition/mods/25450
