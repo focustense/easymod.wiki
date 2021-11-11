@@ -1,6 +1,125 @@
 Use this page to find out if mugshots have been created for a particular NPC overhaul, and if so, which pack to find them in.
 
-
+| Mod | Mugshot Pack |
+| - | - |
+| [Anna NPCs Visual Overhaul - Ella's Version] | [Community 1]
+| [Arissa Re-Imagined] | [Re-Imagined Series]
+| [Auri Re-Imagined] | [Re-Imagined Series]
+| [Avelyn or Elisif] |
+| [Beards of Power - Sons of Skyrim] | [Community 1]
+| [BeastHHBB - Replacer] | [Community 1]
+| [Bijin NPCs] | [Bijin Series]
+| [Bijin Warmaidens] | [Bijin Series]
+| [Bijin Wives] | [Bijin Series]
+| [Borgakh Revamp] |
+| [Botox for Skyrim] |
+| [Captivating Companion Followers] |
+| [Cathedral Player and NPC Overhaul - HMB II] |
+| [Coldsun's Creations] |
+| [Coldsun's Creation Pack 2] |
+| [College of Winterhold Re-Imagined] | [Re-Imagined Series]
+| [Consistent Older People] | [Community 1]
+| [Courageous Women] | [PoeticAnt]
+| [Cuyima Interesting NPCs] | [Interesting NPCs]
+| [Dashing Dawnguard Followers] |
+| [Diversity - A Character Overhaul] |
+| [DX's Better Men of Skyrim] | [Community 1]
+| [Eeekie's Enhanced NPCs] | [Community 1]
+| [Eeekie's High-Poly Real Delphine] |
+| [Eeekie's High-Poly Teldryn Sero] |
+| [Eeekie's Ulfric] |
+| [Elegant Elven Followers] | [Small Mods]
+| [Followers Hirelings and Housecarls] | [Community 1]
+| [Fresh Faces] | [Small Mods]
+| [GLAM Haelga] | [Community 1]
+| [GLAM Karliah] | [Community 1]
+| [GLAM Svana] | [Community 1]
+| [Gman749's Ladies of Dawnguard] |
+| [Gman479's Ladies of Riften] |
+| [Gman479's Ladies of Solitude and Dragon Bridge] |
+| [Gman479's Ladies of Whiterun and Riverwood] |
+| [Grims Miscellaneous SE Mods] |
+| [Handsome Housecarl Followers] |
+| [HearthFire - High Poly Head NPC Replacer] | [Community 1]
+| [High Poly NPC Overhaul 2.0] |
+| [HogsMaws NPC Replacers] |
+| [Housecarl Companions Refine] | [Community 1]
+| [Improved Bards] | [Small Mods]
+| [Interesting Beasts and Beards to Find Them] |
+| [Interesting NPCs Visual Overhaul] | [Interesting NPCs]
+| [Jampion NPCs] | [Jampion]
+| [Jarls Re-Imagined Redux] | [Re-Imagined Series]
+| [Jiub - Morrowind Appearance] | [Community 1]
+| [JK's Skyrim - High Poly Heads and KS Hair] |
+| [Kaidan 2 Visual Overhaul] | [Community 1]
+| [Kalilies NPCs] | [Small Mods]
+| [Kalilies Serana] | [Community 1]
+| [LamaKreis's Maidens of Skyrim - Karliah] | [Community 1]
+| [LamaKreis's Maidens of Skyrim - Lydia] | [Community 1]
+| [LamaKreis's Women of Skyrim - Whiterun] |
+| [Lucien Re-Imagined] | [Re-Imagined Series]
+| [Lucien Replacer - Ella's Version] | [Community 1]
+| [Male NPC Overhaul] | [Community 1]
+| [Males of Skyrim by zzjay] | [Community 1]
+| [Markarth Side Refine] | [Community 1]
+| [Marvelous Mage Followers] | [Community 1]
+| [Metalsabers Beautiful Ladies of Skyrim] | [Metalsaber]
+| [Metalsabers Beautiful Mages of Skyrim] | [Metalsaber]
+| [Metalsabers Beautiful Orcs of Skyrim] | [Metalsaber]
+| [Metalsabers Beautiful Vampires of Skyrim] | [Metalsaber]
+| [Metalsabers Elegant Elves of Skyrim] | [Metalsaber]
+| [Metalsabers Lovely Ladies of Skyrim] | [Metalsaber]
+| [MXT Companions Overhaul] | [Small Mods]
+| [MXT Dawnguard Overhaul] | [Small Mods]
+| [Northbourne NPCs of Falkreath Hold] | [Northbourne]
+| [Northbourne NPCs of Haafingar] | [Northbourne]
+| [Northbourne NPCs of Riverwood] | [Northbourne]
+| [Northbourne NPCs of the Rift] | [Northbourne]
+| [Northbourne NPCs of Whiterun Hold] | [Northbourne]
+| [Northbourne NPCs of Winterhold] | [Northbourne]
+| [Not Quite Vanilla NPC Overhaul - Argonians] | [Community 1]
+| [NVICO - Modular High Poly NPC Overhaul] |
+| [Obscure's Faces of Winterhold] | [Community 1]
+| [Pandorable's Black-Briar Ladies - Maven Ingun] | [Pandorable]
+| [Pandorable's Brelyna and Nevri] | [Pandorable]
+| [Pandorable's Frea] | [Pandorable]
+| [Pandorable's Heroes of Sovngarde] |
+| [Pandorable's Initiates] | [Community 1]
+| [Pandorable's Lethal Ladies - Jenassa Karliah] | [Pandorable]
+| [Pandorable's Marvelous Miners - Annekke Sylgja] |
+| [Pandorable's NPCs] | [Pandorable]
+| [Pandorable's NPCs - Dawnguard] | [Pandorable]
+| [Pandorable's NPCs - Dragonborn] | [Pandorable]
+| [Pandorable's NPCs - Males] | [Pandorable]
+| [Pandorable's NPCs - Males 2] | [Pandorable]
+| [Pandorable's Serana] | [Pandorable]
+| [Pandorable's Shield-Sisters - Aela Ria Njada] | [Pandorable]
+| [Pandorable's Valerica] | [Pandorable]
+| [Pandorable's Warrior Women - Mjoll Uthgerd] | [Pandorable]
+| [Poisoned Aela Sylvan Makeover] | [Community 1]
+| [Pride of Skyrim - AIO] | [PoeticAnt]
+| [Project Ja-Kha'Jay - Khajit Diversity Overhaul] |
+| [Refined Volkihars] | [Community 1]
+| [SavrenX Aela] |
+| [SavrenX Lydia and Jordis] |
+| [SavrenX Mjoll the Mighty Babe] |
+| [SavrenX Ysolda] |
+| [Serana - Daughter of Coldharbour] | [Community 1]
+| [Serana and Claire] |
+| [Serana Re-Imagined] | [Re-Imagined Series]
+| [Serana Replacer - Ella's NPC] | [Community 1]
+| [Seranaholic] | [Small Mods]
+| [Shield Sisters Re-Imagined] | [Re-Imagined Series]
+| [Sofia Re-Imagined] | [Re-Imagined Series]
+| [Stormcloak Rebellion Refine] | [Community 1]
+| [Taarie and Endarie Re-Imagined] | [Re-Imagined Series]
+| [The Devil Drinks Black Briar] |
+| [The Men of Winter] | [Community 1]
+| [The Ordinary Women] | [Small Mods]
+| [Vahdin - Female NPC Replacer] | [Community 1]
+| [Vilja Re-Imagined] | [Re-Imagined Series]
+| [Whiterun Hold Refine] | [Community 1]
+| [WICO - Windsong Immersive Character Overhaul] |
 
 [Anna NPCs Visual Overhaul - Ella's Version]: https://www.nexusmods.com/skyrimspecialedition/mods/32583
 [Arissa Re-Imagined]: https://www.nexusmods.com/skyrimspecialedition/mods/42405
@@ -51,12 +170,14 @@ Use this page to find out if mugshots have been created for a particular NPC ove
 [Jarls Re-Imagined Redux]: https://www.nexusmods.com/skyrimspecialedition/mods/49229
 [Jiub - Morrowind Appearance]: https://www.nexusmods.com/skyrimspecialedition/mods/18651
 [JK's Skyrim - High Poly Heads and KS Hair]: https://www.nexusmods.com/skyrimspecialedition/mods/42130
+[Kaidan 2 Visual Overhaul]: https://www.nexusmods.com/skyrimspecialedition/mods/47923
 [Kalilies NPCs]: https://www.nexusmods.com/skyrimspecialedition/mods/30247
 [Kalilies Serana]: https://www.nexusmods.com/skyrimspecialedition/mods/46994
 [LamaKreis's Maidens of Skyrim - Karliah]: https://www.nexusmods.com/skyrimspecialedition/mods/50750
 [LamaKreis's Maidens of Skyrim - Lydia]: https://www.nexusmods.com/skyrimspecialedition/mods/44158
 [LamaKreis's Women of Skyrim - Whiterun]: https://www.nexusmods.com/skyrimspecialedition/mods/48278
 [Lucien Re-Imagined]: https://www.nexusmods.com/skyrimspecialedition/mods/33607
+[Lucien Replacer - Ella's Version]: https://www.nexusmods.com/skyrimspecialedition/mods/34827
 [Male NPC Overhaul]: https://www.nexusmods.com/skyrimspecialedition/mods/25450
 [Males of Skyrim by zzjay]: https://www.nexusmods.com/skyrimspecialedition/mods/37485
 [Markarth Side Refine]: https://www.nexusmods.com/skyrimspecialedition/mods/37486
@@ -118,3 +239,14 @@ Use this page to find out if mugshots have been created for a particular NPC ove
 [Vilja Re-Imagined]: https://www.nexusmods.com/skyrimspecialedition/mods/30827
 [Whiterun Hold Refine]: https://www.nexusmods.com/skyrimspecialedition/mods/37199
 [WICO - Windsong Immersive Character Overhaul]: https://www.nexusmods.com/skyrimspecialedition/mods/2136
+
+[Bijin Series]: https://www.mediafire.com/file/d58702q5i9lxj18/Mugshots_-_Bijin_Series.7z/file
+[Community 1]: https://www.mediafire.com/file/44gxongyi4lfj5e/Mugshots_-_Community_1.7z/file
+[Interesting NPCs]: https://www.mediafire.com/file/p2rcqdsa0i7e8uy/Mugshots_-_Interesting_NPCs.7z/file
+[Jampion]: https://www.mediafire.com/file/evn3q6r2qc9yt74/Mugshots_-_Jampion_NPCs.7z/file
+[Metalsaber]: https://www.mediafire.com/file/584cw1hq56ir4rg/Mugshots_-_Metalsaber.7z/file
+[Northbourne]: https://www.mediafire.com/file/pifpquia3kfh4hx/Mugshots_-_Northbourne.7z/file
+[Pandorable]: https://www.mediafire.com/file/q5rfskei919qm2r/Mugshots_-_Pandorable.7z/file
+[PoeticAnt]: https://www.mediafire.com/file/nsw02c4q34kw90u/Mugshots_-_Pride_of_Skyrim_%2526_Courageous_Women.7z/file
+[Re-Imagined Series]: https://www.mediafire.com/file/7ikfr83vqhfxgm1/Mugshots_-_Re-Imagined_Series.7z/file
+[Small Mods]: https://www.mediafire.com/file/dmhiwaep2bb82rm/Mugshots_-_Small_Mods.7z/file
