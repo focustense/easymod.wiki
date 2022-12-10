@@ -702,7 +702,7 @@ In absence of testers, the answer is always "maybe". Try it with the [relevant c
 [24]: EasyNPC-‐-Profile#default-plugin
 [25]: http://tes5edit.github.io
 [26]: EasyNPC-‐-Post‐Build-Checker
-[27]: EasyNPC-‐-Home#post-build-checker
+[27]: EasyNPC-‐-Home#first-time-use
 [28]: NPC-Bugs#shouldnt-easynpc-handle-all-of-this
 [29]: Reporting-Bugs#in-game-bugs
 [30]: NPC-Bugs#what-causes-blackface
@@ -729,7 +729,7 @@ In absence of testers, the answer is always "maybe". Try it with the [relevant c
 [51]: images/easynpc/screenshots/bijin-aio-description.png
 [52]: images/easynpc/screenshots/bijin-aio-instructions.png
 [53]: https://www.nexusmods.com/skyrimspecialedition/mods/34930
-[54]: EasyNPC---Profile#face-plugin
+[54]: EasyNPC-‐-Profile#face-plugin
 [55]: images/easynpc/screenshots/mo2-base-mod.png
 [56]: images/easynpc/screenshots/post-build-conflict-vanilla-not-really.png
 [57]: images/easynpc/screenshots/build-missing-facegen.png
