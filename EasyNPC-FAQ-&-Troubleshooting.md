@@ -2,6 +2,36 @@
 
 Can't find your issue here? No problem, feel free to ask about it in the [Discord chat][1].
 
+## Table of Contents
+
+* [App Issues](#app-issues)
+  * [All of the previews are blank/silhouettes](#all-of-the-previews-are-blanksilhouettes)
+  * [I see two or more previews for the same mod, one says "mod not installed"](#i-see-two-or-more-previews-for-the-same-mod-one-says-mod-not-installed)
+  * [The preview says "plugin not loaded", but it is active](#the-preview-says-plugin-not-loaded-but-it-is-active)
+  * [I can't find a specific NPC in the profile view](#i-cant-find-a-specific-npc-in-the-profile-view)
+  * [Can I use a "base mod" for most faces, and customize a smaller number on top of that?](#can-i-use-a-base-mod-for-most-faces-and-customize-a-smaller-number-on-top-of-that)
+  * [Do I need to rebuild after making changes?](#do-i-need-to-rebuild-after-making-changes)
+  * [How do I remove a master dependency?](#how-do-i-remove-a-master-dependency)
+  * [Why do some NPCs show as "unmoddable"?](#why-do-some-npcs-show-as-unmoddable)
+  * [Why is the Post-Build Checker showing a conflict with vanilla?](#why-is-the-post-build-checker-showing-a-conflict-with-vanilla)
+* [Game Issues](#game-issues)
+  * [How do I run the Post-Build Report?](#how-do-i-run-the-post-build-report)
+  * [NPCs have black faces](#npcs-have-black-faces)
+  * [NPCs are missing hair, brows, or other features](#npcs-are-missing-hair-brows-or-other-features)
+  * [NPCs are purple/have purple areas](#npcs-are-purplehave-purple-areas)
+  * [NPCs have neck gaps when loading a saved game](#npcs-have-neck-gaps-when-loading-a-saved-game)
+  * [Game won't load (CTD, ILS, etc.)](#game-wont-load-ctd-ils-etc)
+  * [Other game issues](#other-game-issues)
+* [Compatibility questions](#compatibility-questions)
+  * [Race overhauls (Khajiit, Argonian, Children, etc.)?](#race-overhauls-khajiit-argonian-children-etc)
+  * [Head part replacers?](#head-part-replacers)
+  * [Synthesis and other standalone patchers?](#synthesis-and-other-standalone-patchers)
+  * [Bashed/smashed patches?](#bashedsmashed-patches)
+  * [Merged patches (AIOs)?](#merged-patches-aios)
+  * [Conflict-resolution patches?](#conflict-resolution-patches)
+  * [GOG editions?](#gog-editions)
+  * [Oldrim, Enderal, Fallout, other Bethesda games?](#oldrim-enderal-fallout-other-bethesda-games)
+
 ## App Issues
 
 These questions are about issues within the EasyNPC app itself. If your issue is only visible once you've launched the game, skip to [Game Issues](#game-issues).
