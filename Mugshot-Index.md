@@ -1,5 +1,13 @@
 Use this page to find out if mugshots have been created for a particular NPC overhaul, and if so, which pack to find them in.
 
+## Natural Lighting Mugshots
+
+Nexus user **istenno** has put together over 100 collections using an in-game rig, which will (of course) look much closer to the in-game experience, using better lighting and proper perspective with no fishbowling.
+
+For both the downloads and an up-to-date list of included mods, see: [Natural Lighting Mugshots](https://www.nexusmods.com/skyrimspecialedition/mods/97595)
+
+## Standard Mugshots
+
 | Mod | Mugshot Pack |
 | - | - |
 | [A Rose in the Snow - Reborn] | [Community 2]
